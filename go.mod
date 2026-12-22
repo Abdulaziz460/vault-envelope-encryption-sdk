@@ -39,3 +39,5 @@ require (
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace golang.org/x/crypto v0.42.0 => patch.socket.dev/gopatch/c39248a8-cce3-4b7f-a687-436c0d7bdb07 v0.42.0-socketpatch.1
